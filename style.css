@@ -42,3 +42,89 @@ body {
     white-space: nowrap;
     padding-bottom: 5vw;
 }
+
+@media screen and (min-width: 701px) and (max-width: 1200px) {
+    body {
+        display: block;
+        position: relative;
+        min-height: 100vh;
+    }
+
+    .h {
+        position: fixed;
+        top: 50%;
+        left: 50%;
+        transform: translate(-50%, -50%);
+        font-size: 16px;
+    }
+    .b1,
+    .b2,
+    .b3,
+    .b4 {
+        position: absolute;
+        padding: 0;
+        font-size: 16px;
+        line-height: 2vw;
+    }
+
+    .b1 {
+        top: 67%;
+        left: 7%;
+        transform-origin: top left;
+    }
+
+    .b2 {
+        top: 5%;
+        right: 7%;
+    }
+
+    .b3 {
+        bottom: 6%;
+        right: 38%;
+    }
+
+    .b4 {
+        top: 28%;
+        left: 93%;
+        transform-origin: top left;
+    }
+}
+
+@media screen and (max-width: 700px) {
+    body {
+        grid-template-columns: 1fr;
+        justify-items: center;
+        row-gap: 20px;
+        padding: 32px 0;
+    }
+
+    .h {
+        grid-row: 1;
+        position: static;
+        transform: none;
+        padding: 0;
+        margin-bottom: 20px;
+        font-size: 20px;
+    }
+
+    .b1,
+    .b2,
+    .b3,
+    .b4 {
+        height: 250px;
+        padding: 0;
+        font-size: 16px;
+        line-height: 20px;
+        transform: none;
+    }
+
+    .b2 { grid-row: 2; }
+    .b4 { grid-row: 3; }
+    .b3 { grid-row: 4; }
+    .b1 { grid-row: 5; }
+
+    .b4,
+    .b1 {
+        text-align: end;
+    }
+}
